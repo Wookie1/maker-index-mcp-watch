@@ -1,0 +1,51 @@
+name: Weekly MCP watch
+
+on:
+  schedule:
+    - cron: "0 15 * * 0" # Sundays 15:00 UTC = 8:00 AM America/Phoenix
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check manufacturer MCP endpoints
+        env:
+          GROK_WEBHOOK_URL: ${{ secrets.GROK_WEBHOOK_URL }}
+          GROK_WEBHOOK_SECRET: ${{ secrets.GROK_WEBHOOK_SECRET }}
+        run: python3 check_mcps.py
+
+      - name: Commit snapshot if it changed
+        if: always() && !cancelled()
+        run: |
+          if [ ! -f mcp-snapshot.json ]; then
+            echo "No snapshot written."
+            exit 0
+          fi
+          if git diff --quiet -- mcp-snapshot.json && git diff --cached --quiet -- mcp-snapshot.json; then
+            # Also commit a newly created snapshot that git does not track yet.
+            if git ls-files --error-unmatch mcp-snapshot.json >/dev/null 2>&1; then
+              echo "Snapshot unchanged."
+              exit 0
+            fi
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mcp-snapshot.json
+          if git diff --cached --quiet -- mcp-snapshot.json; then
+            echo "Snapshot unchanged."
+            exit 0
+          fi
+          git commit -m "Update MCP snapshot"
+          git push
