@@ -2,7 +2,7 @@
   "directory_updated": "2026-12-28",
   "directory_url": "https://maker-index.apps.grok.bot/api/manufacturing.json",
   "schema": 1,
-  "shop_count": 24,
+  "shop_count": 25,
   "shops": {
     "austin-custom-cnc": {
       "agent_access": "Live MCP",
@@ -537,6 +537,30 @@
       ],
       "tools_source": "mcp",
       "website": "https://www.rmfg.com"
+    },
+    "rrev-labs": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://rrevlabs.com/mcp",
+      "known_mcp": true,
+      "name": "RREV Labs",
+      "status": "ok",
+      "tool_count": 11,
+      "tools": [
+        "accept_quote",
+        "design_harness",
+        "estimate_custom",
+        "estimate_price",
+        "get_payment_link",
+        "get_request_status",
+        "list_boards",
+        "list_connectors",
+        "list_harnesses",
+        "request_quote",
+        "size_wire"
+      ],
+      "tools_source": "mcp",
+      "website": "https://rrevlabs.com"
     },
     "sawbuck": {
       "agent_access": "Live MCP",
