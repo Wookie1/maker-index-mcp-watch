@@ -1,0 +1,688 @@
+{
+  "directory_updated": "2026-12-28",
+  "directory_url": "https://maker-index.apps.grok.bot/api/manufacturing.json",
+  "schema": 1,
+  "shop_count": 24,
+  "shops": {
+    "austin-custom-cnc": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://austincustomcnc.com/mcp",
+      "known_mcp": true,
+      "name": "Austin Custom CNC",
+      "status": "ok",
+      "tool_count": 5,
+      "tools": [
+        "check_design",
+        "get_design_guide",
+        "get_price",
+        "get_upload_link",
+        "prepare_request"
+      ],
+      "tools_source": "mcp",
+      "website": "https://austincustomcnc.com/cut/"
+    },
+    "buynowcnc": {
+      "agent_access": "Coming Soon",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": false,
+          "reason": "html",
+          "sha256_16": null,
+          "url": "https://buynowcnc.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "html",
+          "sha256_16": null,
+          "url": "https://buynowcnc.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "BuyNowCNC",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://buynowcnc.com"
+    },
+    "circuithub": {
+      "agent_access": "Live MCP",
+      "auth_required": true,
+      "endpoint": "https://mcp.circuithub.com/mcp",
+      "known_mcp": true,
+      "name": "CircuitHub",
+      "status": "auth_required",
+      "tool_count": 51,
+      "tools": [
+        "add_issue_comment",
+        "copy_upload_session",
+        "create_issue",
+        "create_quote",
+        "create_shipping_address",
+        "delete_project",
+        "fix_upload_file",
+        "get_balance",
+        "get_billing_details",
+        "get_board",
+        "get_bom",
+        "get_import_guide",
+        "get_invoice",
+        "get_invoice_pdf",
+        "get_issue",
+        "get_order",
+        "get_payment_method",
+        "get_project",
+        "get_quote",
+        "get_quote_parts",
+        "get_shipping_address",
+        "get_statement",
+        "import_upload_session",
+        "list_distributors",
+        "list_invoices",
+        "list_issues",
+        "list_orders",
+        "list_payment_methods",
+        "list_payments",
+        "list_projects",
+        "list_quotes",
+        "list_shipping_addresses",
+        "list_workspaces",
+        "lock_quote",
+        "open_upload_session",
+        "process_upload_session",
+        "remove_bom_part",
+        "remove_payment_method",
+        "remove_shipping_address",
+        "rename_project",
+        "replace_shipping_address",
+        "request_upload_urls",
+        "search_parts",
+        "set_billing_details",
+        "set_board_impedances",
+        "set_bom_part",
+        "set_default_payment_method",
+        "set_placement_dnp",
+        "unlock_quote",
+        "update_board",
+        "upload_files"
+      ],
+      "tools_source": "docs",
+      "website": "https://www.circuithub.com"
+    },
+    "craftcloud": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://craftcloud3d.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://craftcloud3d.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Craftcloud",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://craftcloud3d.com"
+    },
+    "digital-metal": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://www.digitalmetal.io/api/v1/mcp",
+      "known_mcp": true,
+      "name": "Digital Metal",
+      "status": "ok",
+      "tool_count": 29,
+      "tools": [
+        "casting_design_rules",
+        "create_review_link",
+        "dfm_analyze",
+        "dfm_artifacts",
+        "dfm_assembly",
+        "dfm_assembly_plan",
+        "dfm_casting_report",
+        "dfm_compare",
+        "dfm_create_upload",
+        "dfm_eval_module",
+        "dfm_features",
+        "dfm_job_status",
+        "dfm_list_modules",
+        "dfm_module_detail",
+        "dfm_part_detail",
+        "dfm_process_summary",
+        "dfm_quick_info",
+        "dfm_recommendation",
+        "dfm_recompute",
+        "dfm_rule_schema",
+        "get_agent_guidance",
+        "get_checkout",
+        "get_quote",
+        "get_review",
+        "get_upload",
+        "list_materials",
+        "place_order",
+        "select_quantity",
+        "track_order"
+      ],
+      "tools_source": "mcp",
+      "website": "https://www.digitalmetal.io"
+    },
+    "fabworks": {
+      "agent_access": "Live MCP",
+      "auth_required": true,
+      "endpoint": "https://api.fabworks.com/mcp",
+      "known_mcp": true,
+      "name": "Fabworks",
+      "status": "auth_required",
+      "tool_count": 26,
+      "tools": [
+        "add_quote_parts",
+        "check_order_status",
+        "create_quote",
+        "create_upload",
+        "duplicate_quote",
+        "find_hole_operations",
+        "find_materials",
+        "find_weld_seams",
+        "get_account",
+        "get_agent_guidance",
+        "get_catalog",
+        "get_delivery_options",
+        "get_link",
+        "get_manufacturability",
+        "get_quote",
+        "list_orders",
+        "list_quotes",
+        "read_doc",
+        "remove_from_quote",
+        "reorder",
+        "replace_part_file",
+        "search_docs",
+        "share_quote",
+        "update_quote",
+        "update_quote_assemblies",
+        "update_quote_parts"
+      ],
+      "tools_source": "docs",
+      "website": "https://www.fabworks.com"
+    },
+    "fictiv": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "346231c32936f25f",
+          "url": "https://www.fictiv.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "html",
+          "sha256_16": null,
+          "url": "https://www.fictiv.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Fictiv",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://www.fictiv.com"
+    },
+    "gears-co": {
+      "agent_access": "Coming Soon",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "3b3b7cd845cae323",
+          "url": "https://gears.co/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "html",
+          "sha256_16": null,
+          "url": "https://gears.co/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "gears.co",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://gears.co"
+    },
+    "kineticad": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://get.kineticad.ai/mcp",
+      "known_mcp": true,
+      "name": "KinetiCAD",
+      "status": "ok",
+      "tool_count": 4,
+      "tools": [
+        "build_part",
+        "price_part",
+        "request_order",
+        "view_part"
+      ],
+      "tools_source": "mcp",
+      "website": "https://kineticad.ai"
+    },
+    "osh-cut": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://app.oshcut.com/api/mcp",
+      "known_mcp": true,
+      "name": "OSH Cut",
+      "status": "ok",
+      "tool_count": 25,
+      "tools": [
+        "add_parts_to_cart",
+        "check_manufacturability",
+        "create_asset_upload",
+        "create_tube_design",
+        "delete_asset_upload",
+        "get_asset_upload",
+        "get_capabilities",
+        "get_cart",
+        "get_part",
+        "get_tube_design",
+        "get_tube_design_schema",
+        "get_tube_designer_guide",
+        "list_hardware",
+        "list_materials",
+        "list_powder_colors",
+        "list_taps",
+        "list_tube_design_issue_codes",
+        "process_part",
+        "quote_cart",
+        "remove_cart_parts",
+        "review_saved_tube_design",
+        "review_tube_design",
+        "search_tube_designer_catalog",
+        "update_cart_part",
+        "update_tube_design"
+      ],
+      "tools_source": "mcp",
+      "website": "https://www.oshcut.com"
+    },
+    "osh-park": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://oshpark.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://oshpark.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "OSH Park",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://oshpark.com"
+    },
+    "pikkolo": {
+      "agent_access": "Agent API / Skill",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "95bae8a050649712",
+          "url": "https://pikkoloassembly.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://api.pikkoloassembly.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Pikkolo Assembly",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://pikkoloassembly.com"
+    },
+    "planitia": {
+      "agent_access": "Coming Soon",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": false,
+          "reason": "no_website",
+          "sha256_16": null,
+          "url": null
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "no_website",
+          "sha256_16": null,
+          "url": null
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Planitia Corp.",
+      "status": "no_website",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": null
+    },
+    "pluribus": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://pluribusmfg.com/api/mcp",
+      "known_mcp": true,
+      "name": "Pluribus Manufacturing",
+      "status": "ok",
+      "tool_count": 9,
+      "tools": [
+        "design_plate_frames",
+        "design_rack_mount",
+        "get_3d_quote",
+        "get_catalog",
+        "get_part",
+        "order_part",
+        "quote_3d_print",
+        "request_bid",
+        "search_parts"
+      ],
+      "tools_source": "mcp",
+      "website": "https://pluribusmfg.com"
+    },
+    "polysynth": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://www.polysynth.io/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://www.polysynth.io/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Polysynth",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://www.polysynth.io"
+    },
+    "ponoko": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "9fd9e180c919a0be",
+          "url": "https://www.ponoko.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "html",
+          "sha256_16": null,
+          "url": "https://www.ponoko.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Ponoko",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://www.ponoko.com"
+    },
+    "protolabs": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://www.protolabs.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://www.protolabs.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Protolabs",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://www.protolabs.com"
+    },
+    "rmfg": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://api.rmfg.com/mcp",
+      "known_mcp": true,
+      "name": "RMFG",
+      "status": "ok",
+      "tool_count": 21,
+      "tools": [
+        "begin_project",
+        "configure_design",
+        "connect_account",
+        "create_checkout",
+        "create_review_link",
+        "get_agent_guidance",
+        "get_checkout",
+        "get_delivery_options",
+        "get_dfm",
+        "get_order",
+        "get_quote",
+        "get_review_link",
+        "inspect_design",
+        "list_orders",
+        "prepare_upload",
+        "preview_design",
+        "quote_designs",
+        "read_doc",
+        "search_catalog",
+        "search_docs",
+        "submit_feedback"
+      ],
+      "tools_source": "mcp",
+      "website": "https://www.rmfg.com"
+    },
+    "sawbuck": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://api.sawbuckcabinets.com/mcp",
+      "known_mcp": true,
+      "name": "Sawbuck",
+      "status": "ok",
+      "tool_count": 6,
+      "tools": [
+        "design_from_model",
+        "estimate_design",
+        "find_paint",
+        "get_cabinet_options",
+        "request_quote",
+        "start_design"
+      ],
+      "tools_source": "mcp",
+      "website": "https://sawbuckcabinets.com"
+    },
+    "sendcutsend": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "f2776afd674ca204",
+          "url": "https://sendcutsend.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://sendcutsend.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "SendCutSend",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://sendcutsend.com"
+    },
+    "sierra-circuits": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "b2bda7f8b763a7df",
+          "url": "https://www.protoexpress.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://www.protoexpress.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Sierra Circuits",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://www.protoexpress.com"
+    },
+    "slant-3d": {
+      "agent_access": "Live MCP",
+      "auth_required": false,
+      "endpoint": "https://www.slant3d.com/mcp",
+      "known_mcp": true,
+      "name": "Slant 3D",
+      "status": "ok",
+      "tool_count": 10,
+      "tools": [
+        "get_blog_post",
+        "get_service_info",
+        "list_blog_posts",
+        "list_materials",
+        "quote_checkout",
+        "quote_raw_pricing",
+        "quote_set_quantity",
+        "quote_shipping_options",
+        "quote_upload_part",
+        "quote_upload_part_raw"
+      ],
+      "tools_source": "mcp",
+      "website": "https://www.slant3d.com"
+    },
+    "traceframe": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "cf85f636042f72fc",
+          "url": "https://traceframe.ai/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://traceframe.ai/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "TraceFrame",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://traceframe.ai"
+    },
+    "xometry": {
+      "agent_access": "Web Quote Only",
+      "auth_required": false,
+      "discovery": {
+        "llms_txt": {
+          "present": true,
+          "reason": "ok",
+          "sha256_16": "ce7887624405532a",
+          "url": "https://developer.xometry.com/llms.txt"
+        },
+        "well_known_mcp": {
+          "present": false,
+          "reason": "http_404",
+          "sha256_16": null,
+          "url": "https://developer.xometry.com/.well-known/mcp.json"
+        }
+      },
+      "endpoint": null,
+      "known_mcp": false,
+      "name": "Xometry",
+      "status": "no_mcp",
+      "tool_count": null,
+      "tools": [],
+      "tools_source": null,
+      "website": "https://www.xometry.com"
+    }
+  }
+}
