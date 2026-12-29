@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run unit tests
+        run: python3 -m unittest test_check_mcps.py
+
       - name: Check manufacturer MCP endpoints
         env:
           GROK_WEBHOOK_URL: ${{ secrets.GROK_WEBHOOK_URL }}

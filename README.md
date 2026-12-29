@@ -8,8 +8,10 @@ The GitHub Actions workflow runs every Sunday at 15:00 UTC (8:00 AM America/Phoe
 
 `check_mcps.py` uses only the Python 3 standard library.
 
+Vendor MCP responses, shop URLs, and discovery files are treated as untrusted data. The watcher probes only public `https://` URLs on port 443, resolves hostnames and rejects loopback/private/link-local/reserved addresses, refuses redirects on MCP JSON-RPC POST probes, follows GET redirects only when the target is also a public HTTPS URL, and strips Unicode control/format/BiDi characters from vendor text before writing `mcp-snapshot.json` or the webhook payload. Snapshots stamp `"_trust": "untrusted-vendor-data"` on the vendor-polled result.
+
 1. Downloads the live directory JSON. Override the URL with `DIRECTORY_JSON_URL`.
-2. For each shop that already lists an MCP endpoint, sends MCP `initialize` and `tools/list`. It keeps an `mcp-session-id` when the server returns one, reads both JSON and SSE (`text/event-stream`) replies, follows redirects without dropping the POST body, and falls back to `tools/list` alone if a server allows that.
+2. For each shop that already lists an MCP endpoint, sends MCP `initialize` and `tools/list`. It keeps an `mcp-session-id` when the server returns one, reads both JSON and SSE (`text/event-stream`) replies, rejects redirects on those POST probes, and falls back to `tools/list` alone if a server allows that.
 3. Fabworks and CircuitHub require authentication, so anonymous `tools/list` returns 401. The script confirms the endpoint is an MCP auth challenge, then reads the public tool tables:
    - Fabworks: https://www.fabworks.com/resources/developers/mcp.md
    - CircuitHub: https://api.circuithub.com/docs/ai-agents/tools (requested as Markdown)
@@ -41,5 +43,6 @@ The workflow has `permissions: contents: write` so it can commit `mcp-snapshot.j
 ## Local check
 
 ```bash
+python3 -m unittest test_check_mcps.py
 python3 check_mcps.py --dry-run
 ```
